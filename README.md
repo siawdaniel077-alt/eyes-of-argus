@@ -1,9 +1,5 @@
 ![Eyes of Argus Banner](assets/wow.png)
 
-<p align="center">
-  <img src="wow.jpg" alt="Eyes of Argus Banner" width="800" />
-</p>
-
 # Eyes of Argus
 
 **Eyes of Argus** is a Python-based ethical hacking and web reconnaissance CLI tool built by **#katashi** (Kelvin Lawrence).
