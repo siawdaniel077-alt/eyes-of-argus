@@ -16,7 +16,7 @@
 
 * `argus.py` — Main Python script
 * `common.txt` — Wordlist for web directory brute-forcing
-* Xavi password wordlist — Wordlist for hash cracking
+* Xato -net-password wordlist — Wordlist for hash cracking
 * `wow.jpg` — Tool banner & menu preview
 
 ## 🚀 How to Run
