@@ -35,6 +35,13 @@
    python argus.py
    ```
 
+## ⚠️ Troubleshooting: Missing Modules
+
+If you run `argus.py` and get a `ModuleNotFoundError` (meaning a required Python module isn't installed), run:
+
+```bash
+pip install <module_name> --break-system-packages
+
 ## ⚠️ Disclaimer
 
 This tool is created strictly for **educational purposes and authorized security testing only**. Do not run this tool against any website or network without explicit permission.
