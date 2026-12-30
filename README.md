@@ -1,3 +1,5 @@
+![Eyes of Argus Banner](assets/wow.jpg)
+
 <p align="center">
   <img src="wow.jpg" alt="Eyes of Argus Banner" width="800" />
 </p>
