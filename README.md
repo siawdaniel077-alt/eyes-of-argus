@@ -2,7 +2,7 @@
 
 # Eyes of Argus
 
-**Eyes of Argus** is a Python-based ethical hacking and web reconnaissance CLI tool built by **#katashi** (Kelvin Lawrence).
+**Eyes of Argus** is a Python-based ethical hacking and web reconnaissance CLI tool built by **Daniel Siaw** from **Katashi Securities**
 
 ## ✨ Features
 
